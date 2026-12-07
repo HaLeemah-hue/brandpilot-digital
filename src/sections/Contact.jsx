@@ -144,13 +144,13 @@ ${message}`
               <div className="contact-social-links">
 
                 <a
-                  href="https://youtube.com/@brandpilot_digital?si=SRjLx7FhodwqjA0P"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="YouTube"
-                >
-                  <Play size={21} />
-                </a>
+  href="https://wa.me/2348123176094"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="WhatsApp"
+>
+  <MessageCircle size={21} />
+</a>
 
                 <a
                   href="https://www.tiktok.com/@brandpilotdigital?_r=1&_t=ZS-99oORceNbmB"
