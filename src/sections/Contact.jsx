@@ -35,7 +35,7 @@ Service Interested In: ${service}
 Project Details:
 ${message}`
 
-    const phoneNumber = '2349131132788'
+    const phoneNumber = '2348123176094'
 
     const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`
 
@@ -122,7 +122,7 @@ ${message}`
               <div>
                 <span>Phone / WhatsApp</span>
                 <p>
-                  <a href="tel:09131132788">09131132788</a>
+                  <a href="tel:08123176094">08123176094</a>
                   <br />
                   <a href="tel:09152395565">09152395565</a>
                 </p>

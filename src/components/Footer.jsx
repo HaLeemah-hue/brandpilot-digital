@@ -1,3 +1,4 @@
+import { Link } from 'lucide-react'
 import logo from '../assets/brandpilot-logo.PNG'
 import './Footer.css'
 
