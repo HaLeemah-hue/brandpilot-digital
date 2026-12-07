@@ -1,7 +1,7 @@
 import './WhatsAppButton.css'
 
 function WhatsAppButton() {
-  const phoneNumber = '2349131132788'
+  const phoneNumber = '2348123176094'
   const message = 'Hello BrandPilot Digital! I would like to make an enquiry about your services.'
 
   const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`

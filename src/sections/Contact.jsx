@@ -171,13 +171,13 @@ ${message}`
                 </a>
 
                 <a
-                  href="https://whatsapp.com/channel/0029Vb8SQw7CXC3QsiZUkz2x"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="WhatsApp Channel"
-                >
-                  <MessageCircle size={21} />
-                </a>
+  href="https://wa.me/2348123176094"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="WhatsApp"
+>
+  <MessageCircle size={21} />
+</a>
 
               </div>
             </div>
